@@ -1,0 +1,18 @@
+# Repo gốc tham khảo (clone từ taooceros/mailstream)
+mailstream/
+
+# Rust build artifacts
+**/target/
+**/*.rs.bk
+
+# Local databases & secrets
+*.db
+*.db-wal
+*.db-shm
+.env
+*.token
+*.key
+
+# OS / IDE
+.DS_Store
+Thumbs.db
