@@ -1,0 +1,13 @@
+[workspace]
+resolver = "3"
+members = [
+    "rust-lab",
+    "crates/engine",
+    "crates/ffi",
+    "crates/cli",
+    "crates/ui"
+]
+
+[workspace.package]
+edition = "2024"
+version = "0.1.0"
