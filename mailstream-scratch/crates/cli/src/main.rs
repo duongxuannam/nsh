@@ -4,8 +4,7 @@ use std::process::ExitCode;
 
 fn main() -> ExitCode {
     let args: Vec<String> = std::env::args().skip(1).collect();
-    let engine = Engine::new(Box::new(SeedProvider::defa
-        ult()));
+    let engine = Engine::new(Box::new(SeedProvider::default()));
 
     match args.first().map(String::as_str) {
         Some("list") => match run_list(&engine) {
