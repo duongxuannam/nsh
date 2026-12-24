@@ -1,3 +1,6 @@
+pub mod design;
+pub mod mini_chat;
+
 #[derive(Debug, Default, PartialEq, Eq)]
 pub struct UiSelectionState {
     pub selected_mailbox: String,
