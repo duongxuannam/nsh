@@ -4,11 +4,11 @@ Dựng ba cột trên dữ liệu cố định. Dùng NSH làm chuẩn, các đ�
 
 ## 04.1 · Thiết kế State Snapshot & ViewModel (`display.rs`, `people.rs`)
 - **Tham khảo:** `mailstream/FFI/src/display.rs`, `FFI/src/people.rs`
-- [ ] Định nghĩa các struct tối ưu cho việc render (ngày giờ đã format sẵn kiểu `"10:42 AM"` / `"Yesterday"`, danh sách gợi ý liên hệ `people.rs`).
+- [x] Định nghĩa các struct tối ưu cho việc render (ngày giờ đã format sẵn kiểu `"10:42 AM"` / `"Yesterday"`, danh sách gợi ý liên hệ `people.rs`).
 
 ## 04.2 · Các Component nguyên tử (Atoms)
 - **Tham khảo:** `mailstream/GPUI/src/controls.rs`, `GPUI/src/icons.rs`
-- [ ] Tự code từng widget cơ bản và test hiển thị trên 1 màn hình sandbox:
+- [x] Tự code từng widget cơ bản và test hiển thị trên 1 màn hình sandbox:
   - `Icon` (load từ SVG).
   - `Avatar` (vòng tròn hiển thị ảnh hoặc 2 chữ cái đầu).
   - `Badge` (số lượng thư chưa đọc, nhãn/tag màu).
@@ -17,25 +17,25 @@ Dựng ba cột trên dữ liệu cố định. Dùng NSH làm chuẩn, các đ�
 
 ## 04.3 · Component Sidebar (`ui-sidebar`)
 - **Tham khảo:** `mailstream/NSH/src/ui/`
-- [ ] Dựng cột trái gồm: danh sách Account, các hộp thư (`Inbox`, `Starred`, `Sent`, `Drafts`, `Archive`, `Trash`), bộ lọc nhanh và nút `Compose`.
-- [ ] Click vào mục nào thì highlight mục đó và bắn ra sự kiện `SelectMailbox(Mailbox)`.
+- [x] Dựng cột trái gồm: danh sách Account, các hộp thư (`Inbox`, `Starred`, `Sent`, `Drafts`, `Archive`, `Trash`), bộ lọc nhanh và nút `Compose`.
+- [x] Click vào mục nào thì highlight mục đó và bắn ra sự kiện `SelectMailbox(Mailbox)`.
 
 ## 04.4 · ThreadRow từ file trống
 
-- [ ] Đọc NSH/crates/mail/src/list.rs sau lần tự dựng đầu tiên. Tạo thread_row.rs và dữ liệu mẫu trong crate ui.
-- [ ] Dựng container ngang, avatar, cột nội dung và cột thời gian. Dùng chữ đầu khi chưa có ảnh.
-- [ ] Hiển thị người gửi, subject và snippet. Thử subject rỗng, dài 500 ký tự và tiếng Việt.
-- [ ] Thêm icon sao, số thư và đính kèm. Kiểm tra từng tổ hợp ẩn/hiện.
-- [ ] Phân biệt unread, hover và selected ở cả hai theme. Thử scale 100%, 125%, 150% và 200%.
-- [ ] Phát sự kiện chọn theo ID. Click sao chỉ đổi sao, không mở thư.
-- [ ] Tự thêm snooze từ yêu cầu hành vi rồi giải thích phần state cần thay đổi.
+- [x] Đọc NSH/crates/mail/src/list.rs sau lần tự dựng đầu tiên. Tạo thread_row.rs và dữ liệu mẫu trong crate ui.
+- [x] Dựng container ngang, avatar, cột nội dung và cột thời gian. Dùng chữ đầu khi chưa có ảnh.
+- [x] Hiển thị người gửi, subject và snippet. Thử subject rỗng, dài 500 ký tự và tiếng Việt.
+- [x] Thêm icon sao, số thư và đính kèm. Kiểm tra từng tổ hợp ẩn/hiện.
+- [x] Phân biệt unread, hover và selected ở cả hai theme. Thử scale 100%, 125%, 150% và 200%.
+- [x] Phát sự kiện chọn theo ID. Click sao chỉ đổi sao, không mở thư.
+- [x] Tự thêm snooze từ yêu cầu hành vi rồi giải thích phần state cần thay đổi.
 
 ## 04.5 · Component Thread Row & Virtualized List (`ui-mail`)
 - **Tham khảo:** `mailstream/NSH/crates/mail/`
-- [ ] **Bước nhỏ 1:** Thiết kế **1 dòng Thread Row** duy nhất (Avatar, Tên người gửi in đậm nếu chưa đọc, Thời gian, Tiêu đề, 1 dòng Snippet, icon Ngôi sao / Đính kèm / Số thư trong luồng).
-- [ ] **Bước nhỏ 2:** Hiển thị danh sách 20 dòng dữ liệu giả, hỗ trợ hover, click chọn dòng.
-- [ ] **Bước nhỏ 3 (Quan trọng cho 120 FPS):** Nâng cấp lên **Virtualized List** — chỉ render ~20 dòng đang nằm trong khung nhìn (viewport) dù mảng dữ liệu có **10.000 dòng giả**.
-- [ ] **Tiêu chí hoàn thành:** Cuộn danh sách 10.000 dòng giả mượt mà, không giật lag, bộ nhớ ổn định.
+- [x] **Bước nhỏ 1:** Thiết kế **1 dòng Thread Row** duy nhất (Avatar, Tên người gửi in đậm nếu chưa đọc, Thời gian, Tiêu đề, 1 dòng Snippet, icon Ngôi sao / Đính kèm / Số thư trong luồng).
+- [x] **Bước nhỏ 2:** Hiển thị danh sách 20 dòng dữ liệu giả, hỗ trợ hover, click chọn dòng.
+- [x] **Bước nhỏ 3 (Quan trọng cho 120 FPS):** Nâng cấp lên **Virtualized List** — chỉ render ~20 dòng đang nằm trong khung nhìn (viewport) dù mảng dữ liệu có **10.000 dòng giả**.
+- [x] **Tiêu chí hoàn thành:** Cuộn danh sách 10.000 dòng giả mượt mà, không giật lag, bộ nhớ ổn định.
 
 ## 04.6 · Bộ làm sạch HTML Email & Chặn Tracking (`mail_html.rs`, `html_page.rs`)
 - **Tham khảo:** `mailstream/FFI/src/mail_html.rs`, `FFI/src/html_page.rs`

@@ -1,5 +1,9 @@
+pub mod atoms;
 pub mod design;
 pub mod mini_chat;
+pub mod sidebar;
+pub mod thread_list;
+pub mod thread_row;
 
 #[derive(Debug, Default, PartialEq, Eq)]
 pub struct UiSelectionState {

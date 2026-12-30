@@ -50,4 +50,17 @@ impl Colors {
             argb(0x592B2420).into()
         }
     }
+
+    /// Lớp phủ nhẹ khi rê chuột (hover)
+    pub fn hover() -> AdaptiveColor {
+        adaptive(0x126B4524, 0x1AFFE8D0)
+    }
+    /// Lớp phủ khi nhấn giữ chuột (active/pressed)
+    pub fn pressed() -> AdaptiveColor {
+        adaptive(0x226B4524, 0x2EFFE8D0)
+    }
+    /// Màu vàng cho ngôi sao đánh dấu thư
+    pub fn star() -> AdaptiveColor {
+        adaptive(0xFFF5A623, 0xFFFFB800)
+    }
 }

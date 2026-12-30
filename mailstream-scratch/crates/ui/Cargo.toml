@@ -4,6 +4,8 @@ version = "0.1.0"
 edition = "2024"
 
 [dependencies]
+scratch-ffi = { path = "../ffi" }
+scratch-engine = { path = "../engine" }
 nsh-base = { version = "0.9", default-features = false }
 nsh-core = {version = "0.9", default-features = false, features = ["svg"]}
 tokio = { version = "1", default-features = false, features = ["sync"] }

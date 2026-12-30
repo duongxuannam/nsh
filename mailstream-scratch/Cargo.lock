@@ -2058,6 +2058,10 @@ dependencies = [
 [[package]]
 name = "scratch-ffi"
 version = "0.1.0"
+dependencies = [
+ "chrono",
+ "scratch-engine",
+]
 
 [[package]]
 name = "scratch-ui"
@@ -2068,6 +2072,8 @@ dependencies = [
  "nsh-engine",
  "nsh-platform-windows",
  "nsh-testing",
+ "scratch-engine",
+ "scratch-ffi",
  "tokio",
 ]
 
